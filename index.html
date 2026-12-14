@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>lucky.zip</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.babylonjs.com/babylon.js"></script>
+</head>
+<body>
+  <canvas id="renderCanvas"></canvas>
+  <div class="fog-vignette"></div>
+
+  <main class="hud">
+    <header class="top-bar">
+      <div class="brand">
+        <h1>✧ lucky.zip</h1>
+        <button id="soundToggleBtn" class="ghost-btn" title="Toggle the gentle music and soft sounds">♫ music: off</button>
+      </div>
+      <button id="toggleJarBtn" class="pill-btn">jar [<span id="jarCount">0</span>]</button>
+    </header>
+
+    <section id="stepStart" class="stage fade-in">
+      <p class="whisper-label">how are you feeling right now?</p>
+      <p class="stage-note">Choose what feels closest. A quieter theme will be picked for you.</p>
+      <div class="float-grid feeling-grid" id="feelingChoices"></div>
+    </section>
+
+    <section id="stepWord" class="stage hidden">
+      <p class="whisper-label" id="themeHint">which word feels like it could help?</p>
+      <p class="stage-note">A quiet theme is chosen for you. Pick one word to carry with you.</p>
+      <div class="float-grid four-words" id="wordChips"></div>
+      <div class="row-actions">
+        <button id="reshuffleBtn" class="ghost-btn">↻ new set of 4</button>
+      </div>
+    </section>
+
+    <section id="stepLoading" class="stage hidden">
+      <div class="loader-ring"></div>
+      <p class="loading-note" id="loadingText">unzipping your note...</p>
+    </section>
+
+    <section id="stepCrack" class="stage bottom-stage hidden">
+      <p class="whisper-label pulse-text">click the cookie to crack it open</p>
+      <p class="sub-hint" id="selectionSummary"></p>
+    </section>
+
+    <section id="stepSlip" class="stage hidden">
+      <div class="slip-wrapper" id="slipWrapper">
+        <div class="slip-card" id="slipCard">
+          <div class="slip-face slip-front">
+            <span class="slip-tag" id="slipTag"></span>
+            <p class="slip-text" id="fortuneText"></p>
+            <span class="lucky-cue" id="luckyCue"></span>
+          </div>
+          <div class="slip-face slip-back">
+            <span class="slip-tag">grounding reset</span>
+            <p class="slip-text" id="groundingText"></p>
+          </div>
+        </div>
+      </div>
+
+      <p class="bubble-guide" id="bubbleGuide">A little reset: place the mist bubbles, then tap each one as it floats.</p>
+      <div class="slip-controls">
+        <button id="flipSlipBtn" class="action-btn">flip slip</button>
+        <button id="spawnBubblesBtn" class="action-btn">begin bubble reset</button>
+        <button id="saveJarBtn" class="action-btn">add to jar</button>
+        <button id="newDrawBtn" class="ghost-btn">new draw</button>
+      </div>
+    </section>
+
+    <aside id="jarDrawer" class="drawer hidden">
+      <div class="drawer-header">
+        <h2>lucky.zip / jar</h2>
+        <button id="closeJarBtn" class="ghost-btn">✕</button>
+      </div>
+      <ul id="jarList" class="jar-list"></ul>
+    </aside>
+  </main>
+
+  <div id="bubbleLayer" class="bubble-layer" aria-label="Grounding bubbles"></div>
+
+  <script src="fortunes.js"></script>
+  <script src="sound.js"></script>
+  <script src="scene.js"></script>
+</body>
+</html>
