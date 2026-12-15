@@ -11,10 +11,10 @@
       "save",
       "branch",
       "access",
-      "external",
       "modular",
-      "tests",
-      "defense"
+      "settings",
+      "external",
+      "tshirt"
     ],
     "engine": "Visual Studio Code / Babylon.js / HTML, CSS, JavaScript",
     "environmentTest": true,
@@ -73,28 +73,28 @@
         "evidence": "Demonstrate keyboard access, readable contrast, clear feedback and one user-tested accessibility improvement."
       },
       {
-        "id": "external",
-        "code": "R13",
-        "title": "External playtest and revision",
-        "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
-      },
-      {
         "id": "modular",
         "code": "R09",
         "title": "Modular architecture",
         "evidence": "Show a module/class diagram, clear responsibilities and a change made without rewriting unrelated systems."
       },
       {
-        "id": "tests",
-        "code": "R10",
-        "title": "Automated regression tests",
-        "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
+        "id": "settings",
+        "code": "R04",
+        "title": "Settings that persist",
+        "evidence": "Provide useful settings, validate changes, save them and demonstrate restoration. This must extend beyond the same progress data."
       },
       {
-        "id": "defense",
-        "code": "R14",
-        "title": "Architecture defense and maintenance guide",
-        "evidence": "Individually explain unfamiliar code sections, trace data flow and make a small requested change."
+        "id": "external",
+        "code": "R13",
+        "title": "External playtest and revision",
+        "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
+      },
+      {
+        "id": "tshirt",
+        "code": "R24",
+        "title": "Project T-shirt design + mockup",
+        "evidence": "Create an original graphic connected to your project in Canva or another design tool. Submit the editable source or export, a readable PNG and a shirt mockup, plus a short design explanation. No purchase or paid account is required."
       }
     ],
     "tasks": [],
