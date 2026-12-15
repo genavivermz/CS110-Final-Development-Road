@@ -11,10 +11,7 @@
       "save",
       "branch",
       "access",
-      "inventory",
       "external",
-      "search",
-      "dialogue",
       "modular",
       "tests",
       "defense"
@@ -76,28 +73,10 @@
         "evidence": "Demonstrate keyboard access, readable contrast, clear feedback and one user-tested accessibility improvement."
       },
       {
-        "id": "inventory",
-        "code": "R05",
-        "title": "Inventory or structured collection",
-        "evidence": "Add, remove and inspect structured items. Test limits and invalid actions."
-      },
-      {
         "id": "external",
         "code": "R13",
         "title": "External playtest and revision",
         "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
-      },
-      {
-        "id": "search",
-        "code": "R07",
-        "title": "Search, sort and filter",
-        "evidence": "Demonstrate useful search/filter combinations and empty/error states over a real collection."
-      },
-      {
-        "id": "dialogue",
-        "code": "R06",
-        "title": "Reusable dialogue or interaction system",
-        "evidence": "Use data-driven interactions in more than one situation; show how new content can be added."
       },
       {
         "id": "modular",
