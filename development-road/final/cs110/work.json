@@ -11,12 +11,9 @@
       "save",
       "branch",
       "access",
-      "quick-card",
-      "project-mark",
-      "ai-promo",
-      "tshirt",
       "inventory",
-      "settings"
+      "settings",
+      "external"
     ],
     "engine": "Visual Studio Code / Babylon.js / HTML, CSS, JavaScript",
     "environmentTest": true,
@@ -75,30 +72,6 @@
         "evidence": "Demonstrate keyboard access, readable contrast, clear feedback and one user-tested accessibility improvement."
       },
       {
-        "id": "quick-card",
-        "code": "R27",
-        "title": "Illustrated player or user quick start",
-        "evidence": "Create a one-page illustrated controls or getting-started card for your actual project. Include the source/export and document one person trying its instructions. This is distinct from the required run guide."
-      },
-      {
-        "id": "project-mark",
-        "code": "R26",
-        "title": "Project logo or title treatment",
-        "evidence": "Design a project-specific logo or title mark. Include the editable source, a clean export, one in-context use and a short explanation. Use a separate artifact from the T-shirt graphic."
-      },
-      {
-        "id": "ai-promo",
-        "code": "R25",
-        "title": "AI-assisted promotional illustration",
-        "evidence": "Create a project-specific concept or promotional render. Save the tool name, prompt, selected output, your revisions and credits. Label concept artwork clearly; it is not evidence of working gameplay."
-      },
-      {
-        "id": "tshirt",
-        "code": "R24",
-        "title": "Project T-shirt design + mockup",
-        "evidence": "Create an original graphic connected to your project in Canva or another design tool. Submit the editable source or export, a readable PNG and a shirt mockup, plus a short design explanation. No purchase or paid account is required."
-      },
-      {
         "id": "inventory",
         "code": "R05",
         "title": "Inventory or structured collection",
@@ -109,6 +82,12 @@
         "code": "R04",
         "title": "Settings that persist",
         "evidence": "Provide useful settings, validate changes, save them and demonstrate restoration. This must extend beyond the same progress data."
+      },
+      {
+        "id": "external",
+        "code": "R13",
+        "title": "External playtest and revision",
+        "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
       }
     ],
     "tasks": [],
