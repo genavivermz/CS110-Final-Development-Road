@@ -13,7 +13,8 @@
       "access",
       "inventory",
       "settings",
-      "external"
+      "external",
+      "search"
     ],
     "engine": "Visual Studio Code / Babylon.js / HTML, CSS, JavaScript",
     "environmentTest": true,
@@ -88,6 +89,12 @@
         "code": "R13",
         "title": "External playtest and revision",
         "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
+      },
+      {
+        "id": "search",
+        "code": "R07",
+        "title": "Search, sort and filter",
+        "evidence": "Demonstrate useful search/filter combinations and empty/error states over a real collection."
       }
     ],
     "tasks": [],
