@@ -5,7 +5,7 @@
   "name": "Genavive Ramirez",
   "work": {
     "project": "Genavive's Final Mission",
-    "projectDescription": "User: Young student founders seeking a structured roadmap for their social impact projects.\nPurpose: To generate a personalized milestone path and surface matched opportunities based on the user's project stage, impact area, and weekly time constraints.\nSmallest working result: An interactive Babylon.js 3D path where user inputs dynamically adjust pacing and clicking any step opens a GUI card with tailored tasks and matched opportunities.\nWhat I will contribute: Building this solo; web-based application end-to end building, using Visual Studio Code, HTML, CSS, JavaScript, and Babylon.js; handling data modeling, pacing logic engine, and 3D UI.",
+    "projectDescription": "User: People with mental health struggles in need of encouragement.\nPurpose: Offering notes of encouragement along with guided actions to improve state of mind (bubble popping, physical actions, etc.).\nSmallest working result: An interactive Babylon.js 3D path where users click through prompts to \"shape\" their fortunes, open a fortune cookie, and receive guidance.\nWhat I will contribute: Building this solo; web-based application end-to end building, using Visual Studio Code, HTML, CSS, JavaScript, and Babylon.js; handling data modeling, pacing logic engine, and 3D UI.",
     "path": "desktop",
     "selected": [
       "save",
@@ -28,8 +28,86 @@
     "supportMode": "closed",
     "role": "Developer",
     "board": {
-      "nodes": [],
-      "edges": [],
+      "nodes": [
+        {
+          "id": "838316d4-8f85-4b9e-b314-8745864a7f37",
+          "kind": "box",
+          "x": 30.204095194396018,
+          "y": 31.78106994421546,
+          "w": 173.4137178884023,
+          "h": 88.55170111610619,
+          "text": "lucky.zip: Interactive 3D mental health and grounding check-in built with Babylon.js and Web Audio, pairing themed word draws with a crackable for",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "fb37ace0-0a06-400e-a4b6-db2174347f4f",
+          "kind": "box",
+          "x": 288.84983036252845,
+          "y": 39.202233945972495,
+          "w": 150,
+          "h": 70,
+          "text": "Inputs: code + assets",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "d47d2417-a1d1-4227-bf31-7b011c91d082",
+          "kind": "box",
+          "x": 400,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Build: core interaction",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "ed5d264c-886b-4a60-a9b4-53a8f93cb966",
+          "kind": "box",
+          "x": 590,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Test: expected behavior",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "32a96e10-0273-4c95-97c2-d8f736b3703c",
+          "kind": "box",
+          "x": 780,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Deliver: source + evidence",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "838316d4-8f85-4b9e-b314-8745864a7f37",
+          "to": "fb37ace0-0a06-400e-a4b6-db2174347f4f"
+        },
+        {
+          "from": "fb37ace0-0a06-400e-a4b6-db2174347f4f",
+          "to": "d47d2417-a1d1-4227-bf31-7b011c91d082"
+        },
+        {
+          "from": "d47d2417-a1d1-4227-bf31-7b011c91d082",
+          "to": "ed5d264c-886b-4a60-a9b4-53a8f93cb966"
+        },
+        {
+          "from": "ed5d264c-886b-4a60-a9b4-53a8f93cb966",
+          "to": "32a96e10-0273-4c95-97c2-d8f736b3703c"
+        }
+      ],
       "strokes": []
     },
     "huddle": {
