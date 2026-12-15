@@ -12,12 +12,12 @@
       "branch",
       "access",
       "inventory",
-      "settings",
       "external",
       "search",
       "dialogue",
       "modular",
-      "tests"
+      "tests",
+      "defense"
     ],
     "engine": "Visual Studio Code / Babylon.js / HTML, CSS, JavaScript",
     "environmentTest": true,
@@ -82,12 +82,6 @@
         "evidence": "Add, remove and inspect structured items. Test limits and invalid actions."
       },
       {
-        "id": "settings",
-        "code": "R04",
-        "title": "Settings that persist",
-        "evidence": "Provide useful settings, validate changes, save them and demonstrate restoration. This must extend beyond the same progress data."
-      },
-      {
         "id": "external",
         "code": "R13",
         "title": "External playtest and revision",
@@ -116,6 +110,12 @@
         "code": "R10",
         "title": "Automated regression tests",
         "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
+      },
+      {
+        "id": "defense",
+        "code": "R14",
+        "title": "Architecture defense and maintenance guide",
+        "evidence": "Individually explain unfamiliar code sections, trace data flow and make a small requested change."
       }
     ],
     "tasks": [],
