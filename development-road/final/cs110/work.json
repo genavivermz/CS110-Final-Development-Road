@@ -14,7 +14,10 @@
       "inventory",
       "settings",
       "external",
-      "search"
+      "search",
+      "dialogue",
+      "modular",
+      "tests"
     ],
     "engine": "Visual Studio Code / Babylon.js / HTML, CSS, JavaScript",
     "environmentTest": true,
@@ -95,6 +98,24 @@
         "code": "R07",
         "title": "Search, sort and filter",
         "evidence": "Demonstrate useful search/filter combinations and empty/error states over a real collection."
+      },
+      {
+        "id": "dialogue",
+        "code": "R06",
+        "title": "Reusable dialogue or interaction system",
+        "evidence": "Use data-driven interactions in more than one situation; show how new content can be added."
+      },
+      {
+        "id": "modular",
+        "code": "R09",
+        "title": "Modular architecture",
+        "evidence": "Show a module/class diagram, clear responsibilities and a change made without rewriting unrelated systems."
+      },
+      {
+        "id": "tests",
+        "code": "R10",
+        "title": "Automated regression tests",
+        "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
       }
     ],
     "tasks": [],
