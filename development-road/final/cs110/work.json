@@ -114,14 +114,21 @@
       "stage": 2,
       "returned": true,
       "goal": "HTML canvas running scene with cookie object, keyframe animation, basic fortune slip overlay with grounding message.",
-      "personal": "As the sole developer.",
-      "questions": ""
+      "personal": "As the sole developer, I handle lucky.zip's development end-to-end in architecture, 3D modeling/animations, storage, data, and atmosphere curation.",
+      "questions": "None for now"
     },
-    "evidence": {},
+    "evidence": {
+      "core": {
+        "result": "3D fortune cookie is designed, opens on click, reveals slip, and plays cracking sound effect.",
+        "test": "",
+        "link": "",
+        "done": true
+      }
+    },
     "dailyDraft": {
-      "meeting": "",
-      "worked": "",
-      "next": "",
+      "meeting": "CS110-2026-12-15",
+      "worked": "Fully articulated points plan, first task, and clarified direction for lucky.zip.",
+      "next": "Build the 3D animation aspect and work on surrounding UI/UX.",
       "blocker": "",
       "evidence": ""
     },
@@ -175,8 +182,37 @@
         "evidence": "Create an original graphic connected to your project in Canva or another design tool. Submit the editable source or export, a readable PNG and a shirt mockup, plus a short design explanation. No purchase or paid account is required."
       }
     ],
-    "tasks": [],
-    "dailyNotes": []
+    "tasks": [
+      {
+        "id": "a21c9cb0-8f19-4e47-8f35-71d898a09812",
+        "title": "Program 3D cookie crack sequence",
+        "owner": "Genavive Ramirez",
+        "due": "2026-12-17T14:39",
+        "done": false,
+        "result": "",
+        "description": "Open the fortune cookie on click, burst open, reveal a 3D slip, complemented by sound of cookie cracking open.",
+        "nodeId": "",
+        "dependsOn": []
+      }
+    ],
+    "dailyNotes": [
+      {
+        "date": "2026-12-15",
+        "revision": 1,
+        "worked": "Fully articulated points plan, first task, and clarified direction for lucky.zip.",
+        "next": "Build the 3D animation aspect and work on surrounding UI/UX.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Program 3D cookie crack sequence",
+            "due": "2026-12-17T14:39",
+            "done": false,
+            "result": ""
+          }
+        ]
+      }
+    ]
   },
   "team": {
     "name": "Genavive's Final Mission",
@@ -191,9 +227,104 @@
     ]
   },
   "sharedPlan": {
-    "goal": "",
-    "plan": "",
-    "tasks": []
+    "goal": "HTML canvas running scene with cookie object, keyframe animation, basic fortune slip overlay with grounding message.",
+    "plan": "I chose this style and idea because mental health is a central concern of mine, and the designs (soft, pastel) add to the soothing/palliative approach. Babylon.js was also best due to the relatively simple architecture required for effectiveness for a more casual-use app.",
+    "board": {
+      "nodes": [
+        {
+          "id": "838316d4-8f85-4b9e-b314-8745864a7f37",
+          "kind": "box",
+          "x": 30.204095194396018,
+          "y": 31.78106994421546,
+          "w": 173.4137178884023,
+          "h": 88.55170111610619,
+          "text": "lucky.zip: Interactive 3D mental health and grounding check-in built with Babylon.js and Web Audio, pairing themed word draws with a crackable for",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "fb37ace0-0a06-400e-a4b6-db2174347f4f",
+          "kind": "box",
+          "x": 288.84983036252845,
+          "y": 39.202233945972495,
+          "w": 150,
+          "h": 70,
+          "text": "index.html, style.css, fortunes.js, scene.js, sound.js (built with Babylon.js)",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "d47d2417-a1d1-4227-bf31-7b011c91d082",
+          "kind": "box",
+          "x": 497.402591742361,
+          "y": 41.98514390653139,
+          "w": 150,
+          "h": 70,
+          "text": "Selecting a feeling prompt, cracking 3D fortune cookie, flipping paper slip for grounding exercise, browsing saved notes in a 3D jar.",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "ed5d264c-886b-4a60-a9b4-53a8f93cb966",
+          "kind": "box",
+          "x": 716.1595757090693,
+          "y": 44.76807509917029,
+          "w": 150,
+          "h": 70,
+          "text": "Maps feelings to themes, shuffles words, animated 3D cookie splitting, reveals grounding cues, plays audio, persists notes.",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "32a96e10-0273-4c95-97c2-d8f736b3703c",
+          "kind": "box",
+          "x": 816.1781055043054,
+          "y": 175.56586238527777,
+          "w": 150,
+          "h": 70,
+          "text": "Delivered via GitHub repository; in web/mobile app format",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "838316d4-8f85-4b9e-b314-8745864a7f37",
+          "to": "fb37ace0-0a06-400e-a4b6-db2174347f4f"
+        },
+        {
+          "from": "fb37ace0-0a06-400e-a4b6-db2174347f4f",
+          "to": "d47d2417-a1d1-4227-bf31-7b011c91d082"
+        },
+        {
+          "from": "d47d2417-a1d1-4227-bf31-7b011c91d082",
+          "to": "ed5d264c-886b-4a60-a9b4-53a8f93cb966"
+        },
+        {
+          "from": "ed5d264c-886b-4a60-a9b4-53a8f93cb966",
+          "to": "32a96e10-0273-4c95-97c2-d8f736b3703c"
+        }
+      ],
+      "strokes": []
+    },
+    "tasks": [
+      {
+        "id": "a21c9cb0-8f19-4e47-8f35-71d898a09812",
+        "title": "Program 3D cookie crack sequence",
+        "owner": "Genavive Ramirez",
+        "due": "2026-12-17T14:39",
+        "done": false,
+        "result": "",
+        "description": "Open the fortune cookie on click, burst open, reveal a 3D slip, complemented by sound of cookie cracking open.",
+        "nodeId": "",
+        "dependsOn": []
+      }
+    ]
   },
   "completedReports": []
 }
