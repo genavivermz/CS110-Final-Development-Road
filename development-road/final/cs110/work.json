@@ -119,9 +119,15 @@
     },
     "evidence": {
       "core": {
-        "result": "3D fortune cookie is designed, opens on click, reveals slip, and plays cracking sound effect.",
-        "test": "Work through two prompts --> should reveal calculated fortune slip-->maps the prompt + splits cookie + reveals slip. Checked off!",
-        "link": "scene.js",
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
+      },
+      "save": {
+        "result": "",
+        "test": "",
+        "link": "",
         "done": true
       }
     },
