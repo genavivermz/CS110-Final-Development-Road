@@ -22,7 +22,7 @@
     "ai": "Gemini, ChatGPT",
     "aiVerify": "Compare against ChatGPT responses, research solo if skeptical, run tests.",
     "notes": "What I know:\n- Very comfortable with VS Code as IDE\n- Comfortable with Unity, but more so Babylon.js\n- Well-versed in C#, HTML, CSS, Python, but especially in JavaScript and C++\n- Highly comfortable using Git/GitHub and designing game states & UI\nExample of work I can do:\n- Can build basic objects in gameplay\n- Can design websites tailored to different stories/missions/utilities\nQuestions to resolve:\n- How will I plot out the project's milestones and architecture so everything stays manageable and easy to reference?",
-    "plan": "",
+    "plan": "I chose this style and idea because mental health is a central concern of mine, and the designs (soft, pastel) add to the soothing/palliative approach. Babylon.js was also best due to the relatively simple architecture required for effectiveness for a more casual-use app.",
     "availability": "",
     "service": "",
     "supportMode": "closed",
@@ -48,7 +48,7 @@
           "y": 39.202233945972495,
           "w": 150,
           "h": 70,
-          "text": "Inputs: code + assets",
+          "text": "index.html, style.css, fortunes.js, scene.js, sound.js (built with Babylon.js)",
           "owner": "",
           "due": "",
           "description": ""
@@ -56,11 +56,11 @@
         {
           "id": "d47d2417-a1d1-4227-bf31-7b011c91d082",
           "kind": "box",
-          "x": 400,
-          "y": 170,
+          "x": 497.402591742361,
+          "y": 41.98514390653139,
           "w": 150,
           "h": 70,
-          "text": "Build: core interaction",
+          "text": "Selecting a feeling prompt, cracking 3D fortune cookie, flipping paper slip for grounding exercise, browsing saved notes in a 3D jar.",
           "owner": "",
           "due": "",
           "description": ""
@@ -68,11 +68,11 @@
         {
           "id": "ed5d264c-886b-4a60-a9b4-53a8f93cb966",
           "kind": "box",
-          "x": 590,
-          "y": 170,
+          "x": 716.1595757090693,
+          "y": 44.76807509917029,
           "w": 150,
           "h": 70,
-          "text": "Test: expected behavior",
+          "text": "Maps feelings to themes, shuffles words, animated 3D cookie splitting, reveals grounding cues, plays audio, persists notes.",
           "owner": "",
           "due": "",
           "description": ""
@@ -80,11 +80,11 @@
         {
           "id": "32a96e10-0273-4c95-97c2-d8f736b3703c",
           "kind": "box",
-          "x": 780,
-          "y": 170,
+          "x": 816.1781055043054,
+          "y": 175.56586238527777,
           "w": 150,
           "h": 70,
-          "text": "Deliver: source + evidence",
+          "text": "Delivered via GitHub repository; in web/mobile app format",
           "owner": "",
           "due": "",
           "description": ""
@@ -111,10 +111,10 @@
       "strokes": []
     },
     "huddle": {
-      "stage": 1,
+      "stage": 2,
       "returned": true,
-      "goal": "",
-      "personal": "",
+      "goal": "HTML canvas running scene with cookie object, keyframe animation, basic fortune slip overlay with grounding message.",
+      "personal": "As the sole developer.",
       "questions": ""
     },
     "evidence": {},
