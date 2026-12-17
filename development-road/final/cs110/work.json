@@ -119,14 +119,20 @@
     },
     "evidence": {
       "core": {
-        "result": "Can open lucky.zip, pick a feeling, pick one of four words, and crack open the cookie to read my fortune/grounding message. T",
-        "test": "",
+        "result": "Can open lucky.zip, pick a feeling, pick one of four words, and crack open the cookie to read my fortune/grounding message. The word's letters (of the 4 words) are converted into numbers, summed until it reaches one digit, and that digit opens one of the notes numbered under each feeling. The grounding note, the bubble activity, and the jar all run from the buttons.",
+        "test": "Choose a feeling, one of four words, and click to crack the cookie --> cookie opens in the center, slip shows the note for that word --> I chose overwhelmed, then fern, and cracked, and slip showed \"Let the loudest worry stand aside for a minute.\"",
         "link": "",
         "done": true
       },
       "save": {
         "result": "",
         "test": "",
+        "link": "",
+        "done": true
+      },
+      "branch": {
+        "result": "",
+        "test": "I choose overwhelmed and crack two different words, cloud and meadow -->",
         "link": "",
         "done": true
       }
