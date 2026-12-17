@@ -138,26 +138,26 @@
       },
       "access": {
         "result": "I can go through the first two prompts with just the keyboard. Tab moves, Enter activates the focused button, and C cracks open the cookie.",
-        "test": "Input: I use only the keyboard, I tab to a feeling and press Enter, tab to a word and press Enter, then press Enter or C to crack the cookie.\nExpected: Each step moves forward accordingly, the focused button has a visible outline, and the text remains easy to read through visual contrast. The buttons Andy first struggled with are easy to navigate now.\nObserved: The keyboard path reaches the note, focus showed as a dark outline, and main text measures 11.69:1 and soft text measures 7.33:1 (both above 4.5:1, which marks that at or above that as being readable!)",
-        "link": "",
-        "done": false
+        "test": "Input: I use only the keyboard, I tab to a feeling and press Enter, tab to a word and press Enter, then press Enter or C to crack the cookie.\nExpected: Each step moves forward accordingly, the focused button has a visible outline, and the text remains easy to read through visual contrast. The buttons Andy first struggled with are easy to navigate now.\nObserved: The keyboard path reaches the note, focus showed as a dark outline, and main text measures 11.69:1 and soft text measures 7.33:1 (both above 4.5:1, which marks that at or above that as being readable!) The slip buttons now say try grounding exercise and try another (clearer language).",
+        "link": "index.html, style.css, app.js, EVIDENCE-MAP.md, evidence/test-results.txt",
+        "done": true
       },
       "modular": {
-        "result": "",
+        "result": "Each file works for one purpose, docs/module-diagram.svg reflects those. The letter sum randomization method I used is in logic/fortune.js. The scene only draws the cookie, settings only stores volume and sensitivity controls, and I can change the digit sum rule in the fortune file without rewriting the other files.",
         "test": "Input: I follow one check in from a feeling, to a word, to the open cookie, and I look at which file owns each step.\nExpected: The letter sum stays in logic/fortune.js, the cookie cracking scene and the settings file don't contain that math.\nObserved: Changing the digit rule is confined to logic/fortune.js and the scene still only draws the cookie and the settings file still only stores volume and sensitivity, passing the boundary checks.",
-        "link": "",
+        "link": "docs/module-diagram.svg, logic/fortune.js, logic/mission.js, logic/jar.js, logic/settings.js, scene.js, evidence/test-results.txt",
         "done": true
       },
       "settings": {
-        "result": "",
+        "result": "Implemented volume, camera sensitivity, text sizing, and reduced motion to save on their own in a different file from the jar file. After reloading, the settings are restored and the screen goes back to the first feeling prompts.",
         "test": "Input: I set the volume to 30% and camera sensitivity to 1.60x, reload the page, then load evidence/damaged-settings.json.\nExpected: The sliders come back after reloading, volume of 4 is rejected without changing the saved volume.\nObserved: After reloading, the volume and sensitivity were still what I had set, and the page was back on the feelings prompt. Loading the file with volume 4 was rejected and the saved volume stayed 0.25.",
-        "link": "",
+        "link": "logic/settings.js, app.js, evidence/sample-settings.json, evidence/damaged-settings.json, evidence/test-results.txt",
         "done": true
       },
       "tshirt": {
-        "result": "",
+        "result": "I designed a t-shirt and sole graphic for lucky.zip, using an olive green and web style. Features \"// lucky\" with clovers growing out of it + some kaomoji sparkles to add to the web aesthetic I was going for.",
         "test": "Input: I open design/lucky-zip-mark.png and design/lucky-zip-shirt.png.\nExpected: \"// lucky\" with my clover design is readable on the graphic and that same mark is just copied over onto the white shirt too.\nObserved: Both images show that mark!",
-        "link": "",
+        "link": "design/lucky-zip-mark.png, design/lucky-zip-shirt.png, design/DESIGN.md",
         "done": true
       },
       "profile": {
