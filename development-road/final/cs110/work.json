@@ -126,7 +126,7 @@
       },
       "save": {
         "result": "",
-        "test": "",
+        "test": "Input: I click add to jar, close the page, and open it again then load evidence/damaged-jar.json.\nExpected: The note is still in the jar, the feeling prompts show up, and the broken file doesn't erase the jar.\nObserved: The jar still had the note and the page had the prompts; the broken file said \"That file is not valid JSON. Nothing was changed.\" The jar count of notes stayed the same.",
         "link": "",
         "done": true
       },
@@ -140,7 +140,7 @@
         "result": "",
         "test": "Input: I use only the keyboard, I tab to a feeling and press Enter, tab to a word and press Enter, then press Enter or C to crack the cookie.\nExpected: Each step moves forward accordingly, the focused button has a visible outline, and the text remains easy to read through visual contrast.\nObserved: The keyboard path reaches the note, focus showed as a dark outline, and main text measures 11.69:1 and soft text measures 7.33:1 (both above 4.5:1, which marks that at or above that as being readable!)",
         "link": "",
-        "done": true
+        "done": false
       },
       "modular": {
         "result": "",
