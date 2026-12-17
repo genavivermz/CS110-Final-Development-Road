@@ -1,7 +1,7 @@
 # CS110-Final-Development-Road
 
 # ✧ lucky.zip
-**Interactive 3D mental health and grounding check-in built with Babylon.js and Web Audio. A scenic word's letters choose one of nine notes, then a fortune cookie cracks open.**
+**Interactive 3D mental health and grounding check-in; built with Babylon.js and Web Audio. A scenic word's letters choose one of nine notes, then a fortune cookie cracks open.**
 
 Generic wellness apps often feel clinical, cluttered, or overwhelming when your mind is already running loud. static quote feeds offer passive advice without giving your hands or eyes a quiet moment to slow down.
 
