@@ -121,7 +121,7 @@
       "core": {
         "result": "Can open lucky.zip, pick a feeling, pick one of four words, and crack open the cookie to read my fortune/grounding message. The word's letters (of the 4 words) are converted into numbers, summed until it reaches one digit, and that digit opens one of the notes numbered under each feeling. The grounding note, the bubble activity, and the jar all run from the buttons.",
         "test": "Input: Choose a feeling, one of four words, and click to crack the cookie.\nExpected: Cookie opens in the center, slip shows the note for that word.\nObserved: I chose overwhelmed, then fern, and cracked, and slip showed \"Let the loudest worry stand aside for a minute.\"",
-        "link": "",
+        "link": "https://genavivermz.github.io/CS110-Final-Development-Road/ -",
         "done": true
       },
       "save": {
