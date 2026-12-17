@@ -8,71 +8,88 @@
   <script src="https://cdn.babylonjs.com/babylon.js"></script>
 </head>
 <body>
-  <canvas id="renderCanvas"></canvas>
+  <a class="skip-link" href="#feelingChoices">Skip to feeling choices</a>
+  <canvas id="renderCanvas" aria-hidden="true"></canvas>
   <div class="fog-vignette"></div>
+  <div class="magic-field" aria-hidden="true">
+    <span class="spark"></span><span class="spark"></span><span class="spark"></span><span class="spark"></span>
+    <span class="spark"></span><span class="spark"></span><span class="spark"></span><span class="spark"></span>
+    <span class="wand">✧</span><span class="wand">✧</span><span class="wand">✧</span><span class="wand">✧</span>
+    <span class="wand">✧</span><span class="wand">✧</span>
+  </div>
 
   <main class="hud">
     <header class="top-bar">
       <div class="brand">
-        <h1>✧ lucky.zip</h1>
-        <button id="soundToggleBtn" class="ghost-btn" title="Toggle the gentle music and soft sounds">♫ music: off</button>
+        <h1>lucky.zip <span class="kaomoji" aria-hidden="true">(˶ᵔ ᵕ ᵔ˶)</span></h1>
       </div>
-      <button id="toggleJarBtn" class="pill-btn">jar [<span id="jarCount">0</span>]</button>
+      <div class="top-actions">
+        <button id="soundToggleBtn" class="ghost-btn" type="button" aria-pressed="false">♫ music: off</button>
+        <button id="settingsBtn" class="ghost-btn" type="button">settings</button>
+        <button id="perfBtn" class="ghost-btn" type="button">performance</button>
+        <button id="toggleJarBtn" class="pill-btn" type="button">jar [<span id="jarCount">0</span>]</button>
+      </div>
     </header>
 
+    <p id="statusLive" class="status-live" role="status" aria-live="polite"></p>
+
     <section id="stepStart" class="stage fade-in">
-      <p class="whisper-label">how are you feeling right now?</p>
-      <p class="stage-note">Choose what feels closest. A quieter theme will be picked for you.</p>
-      <div class="float-grid feeling-grid" id="feelingChoices"></div>
+      <p class="whisper-label" tabindex="-1">how are you feeling right now?</p>
+      <p class="stage-note">start your mindfulness check-in; what feels closest to your situation right now? saved notes stay in the jar; a new visit always starts here.</p>
+      <div class="float-grid feeling-grid" id="feelingChoices" role="group" aria-label="Feelings"></div>
     </section>
 
     <section id="stepWord" class="stage hidden">
-      <p class="whisper-label" id="themeHint">which word feels like it could help?</p>
-      <p class="stage-note">A quiet theme is chosen for you. Pick one word to carry with you.</p>
-      <div class="float-grid four-words" id="wordChips"></div>
+      <p class="whisper-label" id="themeHint" tabindex="-1">which word calls to you?</p>
+      <p class="stage-note">*this personalizes your fortune with your current state of energy!*</p>
+      <div class="float-grid four-words" id="wordChips" role="group" aria-label="Words"></div>
       <div class="row-actions">
-        <button id="reshuffleBtn" class="ghost-btn">↻ new set of 4</button>
+        <button id="reshuffleBtn" class="ghost-btn" type="button">new set of 4</button>
+        <button id="backWordBtn" class="ghost-btn" type="button">back</button>
       </div>
     </section>
 
     <section id="stepLoading" class="stage hidden">
       <div class="loader-ring"></div>
-      <p class="loading-note" id="loadingText">unzipping your note...</p>
+      <p class="loading-note" id="loadingText" tabindex="-1">unzipping your note...</p>
     </section>
 
     <section id="stepCrack" class="stage bottom-stage hidden">
-      <p class="whisper-label pulse-text">click the cookie to crack it open</p>
+      <p class="whisper-label" tabindex="-1">click the cookie, or press Enter</p>
       <p class="sub-hint" id="selectionSummary"></p>
+      <div class="row-actions">
+        <button id="crackBtn" class="action-btn" type="button">crack the cookie</button>
+        <button id="backCrackBtn" class="ghost-btn" type="button">back</button>
+      </div>
     </section>
 
-    <section id="stepSlip" class="stage hidden">
+    <section id="stepSlip" class="stage bottom-stage hidden">
       <div class="slip-wrapper" id="slipWrapper">
-        <div class="slip-card" id="slipCard">
+        <div class="slip-card" id="slipCard" tabindex="0" role="button" aria-pressed="false" aria-label="Fortune slip, activate to flip">
           <div class="slip-face slip-front">
             <span class="slip-tag" id="slipTag"></span>
             <p class="slip-text" id="fortuneText"></p>
-            <span class="lucky-cue" id="luckyCue"></span>
           </div>
           <div class="slip-face slip-back">
-            <span class="slip-tag">grounding reset</span>
+            <span class="slip-tag">grounding</span>
             <p class="slip-text" id="groundingText"></p>
           </div>
         </div>
       </div>
 
-      <p class="bubble-guide" id="bubbleGuide">A little reset: place the mist bubbles, then tap each one as it floats.</p>
+      <p class="bubble-guide" id="bubbleGuide" aria-live="polite">The bubbles stay around the cookie.</p>
       <div class="slip-controls">
-        <button id="flipSlipBtn" class="action-btn">flip slip</button>
-        <button id="spawnBubblesBtn" class="action-btn">begin bubble reset</button>
-        <button id="saveJarBtn" class="action-btn">add to jar</button>
-        <button id="newDrawBtn" class="ghost-btn">new draw</button>
+        <button id="flipSlipBtn" class="action-btn" type="button">🌿 try grounding exercise</button>
+        <button id="spawnBubblesBtn" class="action-btn" type="button">🫧 begin bubble reset</button>
+        <button id="leaveEarlyBtn" class="action-btn" type="button">✨ try another</button>
+        <button id="saveJarBtn" class="action-btn" type="button">🫙 add to jar</button>
       </div>
     </section>
 
-    <aside id="jarDrawer" class="drawer hidden">
+    <aside id="jarDrawer" class="drawer hidden" aria-label="Saved notes">
       <div class="drawer-header">
         <h2>lucky.zip / jar</h2>
-        <button id="closeJarBtn" class="ghost-btn">✕</button>
+        <button id="closeJarBtn" class="ghost-btn" type="button">close</button>
       </div>
       <ul id="jarList" class="jar-list"></ul>
     </aside>
@@ -80,8 +97,47 @@
 
   <div id="bubbleLayer" class="bubble-layer" aria-label="Grounding bubbles"></div>
 
+  <dialog id="settingsDialog" aria-labelledby="settingsHeading">
+    <form id="settingsForm">
+      <h2 id="settingsHeading">Settings</h2>
+      <p class="dialog-note">These stay saved on their own. The jar keeps your notes. A new visit always starts at the feelings. Volume and camera sensitivity are checked before they are stored.</p>
+      <label for="volumeSlider">Sound volume <span id="volumeReadout">100%</span></label>
+      <input id="volumeSlider" type="range" min="0" max="100" step="1" value="100" />
+      <label for="sensitivitySlider">Camera sensitivity <span id="sensitivityReadout">1.00×</span></label>
+      <input id="sensitivitySlider" type="range" min="40" max="200" step="5" value="100" />
+      <label class="check-row" for="largeTextInput"><input id="largeTextInput" type="checkbox" /> Larger text</label>
+      <label class="check-row" for="reduceMotionInput"><input id="reduceMotionInput" type="checkbox" /> Reduce motion</label>
+      <p class="dialog-note">Keyboard: Tab moves, Enter activates, C cracks the cookie, Esc closes panels.</p>
+      <div class="dialog-actions">
+        <button id="downloadProgressBtn" class="action-btn" type="button">download jar</button>
+        <button id="loadProgressBtn" class="action-btn" type="button">load jar file</button>
+        <button id="downloadSettingsBtn" class="action-btn" type="button">download settings</button>
+        <button id="loadSettingsBtn" class="action-btn" type="button">load settings file</button>
+        <button id="closeSettingsBtn" class="ghost-btn" type="button">close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="perfDialog" aria-labelledby="perfHeading">
+    <h2 id="perfHeading">Cookie visibility</h2>
+    <p class="dialog-note">The old note card covered the cracked cookie, and the bubbles sat on that card. The same stage is measured again with the cookie kept in the center and the note moved below it.</p>
+    <button id="runPerfBtn" class="action-btn" type="button">measure baseline and improved</button>
+    <pre id="perfOutput" class="perf-output" aria-live="polite"></pre>
+    <button id="closePerfBtn" class="ghost-btn" type="button">close</button>
+  </dialog>
+
+  <input id="progressFile" type="file" accept="application/json,.json" hidden />
+  <input id="settingsFile" type="file" accept="application/json,.json" hidden />
+
   <script src="fortunes.js"></script>
+  <script src="logic/mission.js"></script>
+  <script src="logic/fortune.js"></script>
+  <script src="logic/perf.js"></script>
+  <script src="logic/settings.js"></script>
+  <script src="logic/jar.js"></script>
+  <script src="logic/progress.js"></script>
   <script src="sound.js"></script>
   <script src="scene.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

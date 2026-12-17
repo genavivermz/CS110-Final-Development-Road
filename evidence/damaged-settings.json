@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "lucky-zip-settings",
+  "volume": 4,
+  "sensitivity": 1,
+  "largeText": false,
+  "reduceMotion": false,
+  "musicOn": false
+}

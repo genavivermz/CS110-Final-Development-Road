@@ -1,0 +1,523 @@
+lucky.zip expected versus observed
+All 128 checks passed.
+
+Fortune branch: cloud → digit 1 → One small task is enough for this hour.
+Fortune branch: meadow → digit 7 → Let the loudest worry stand aside for a minute.
+Cookie coverage baseline: 1
+Cookie coverage improved: 0
+Bubbles hidden baseline: 4
+Bubbles hidden improved: 0
+Contrast ink/background: 11.69:1
+Contrast muted/background: 7.33:1
+
+PASS crack before a word is rejected
+  expected: false
+  observed: false
+
+PASS rejected crack keeps the same session
+  expected: {"mission":{"phase":"arrived","feeling":null,"word":null,"digit":0,"noteIndex":0,"popped":0,"needed":5},"draw":null,"wordOptions":null,"previousWordKey":""}
+  observed: {"mission":{"phase":"arrived","feeling":null,"word":null,"digit":0,"noteIndex":0,"popped":0,"needed":5},"draw":null,"wordOptions":null,"previousWordKey":""}
+
+PASS rejected crack stays on the prompts
+  expected: arrived
+  observed: arrived
+
+PASS pop before the reset is rejected
+  expected: false
+  observed: false
+
+PASS rejected pop returns the same state object
+  expected: {"phase":"arrived","feeling":null,"word":null,"digit":0,"noteIndex":0,"popped":0,"needed":5}
+  observed: {"phase":"arrived","feeling":null,"word":null,"digit":0,"noteIndex":0,"popped":0,"needed":5}
+
+PASS a is 1
+  expected: 1
+  observed: 1
+
+PASS z is 26
+  expected: 26
+  observed: 26
+
+PASS cloud reduces to note 1
+  expected: 1
+  observed: 1
+
+PASS meadow reduces to note 7
+  expected: 7
+  observed: 7
+
+PASS cloud letter sum is 55
+  expected: 55
+  observed: 55
+
+PASS meadow letter sum is 61
+  expected: 61
+  observed: 61
+
+PASS digit 1 opens the first overwhelmed note
+  expected: One small task is enough for this hour.
+  observed: One small task is enough for this hour.
+
+PASS digit 7 opens the seventh overwhelmed note
+  expected: Let the loudest worry stand aside for a minute.
+  observed: Let the loudest worry stand aside for a minute.
+
+PASS two digits open two different notes
+  expected: true
+  observed: true
+
+PASS same word, different feeling, different note
+  expected: true
+  observed: true
+
+PASS cloud condition names note 1
+  expected: true
+  observed: true
+
+PASS meadow condition names note 7
+  expected: true
+  observed: true
+
+PASS the two conditions are different
+  expected: true
+  observed: true
+
+PASS choosing meadow moves to the open cookie
+  expected: cookie_cracked
+  observed: cookie_cracked
+
+PASS the mission stores meadow's digit
+  expected: 7
+  observed: 7
+
+PASS the opened note is overwhelmed note 7
+  expected: Let the loudest worry stand aside for a minute.
+  observed: Let the loudest worry stand aside for a minute.
+
+PASS choosing cloud stores digit 1
+  expected: 1
+  observed: 1
+
+PASS the opened note is overwhelmed note 1
+  expected: One small task is enough for this hour.
+  observed: One small task is enough for this hour.
+
+PASS the two open notes are different outcomes
+  expected: true
+  observed: true
+
+PASS a digit that does not match its note is rejected
+  expected: digit_mismatch
+  observed: digit_mismatch
+
+PASS overwhelmed has 9 notes
+  expected: 9
+  observed: 9
+
+PASS overwhelmed has 9 grounding lines
+  expected: 9
+  observed: 9
+
+PASS stuck has 9 notes
+  expected: 9
+  observed: 9
+
+PASS stuck has 9 grounding lines
+  expected: 9
+  observed: 9
+
+PASS heavy has 9 notes
+  expected: 9
+  observed: 9
+
+PASS heavy has 9 grounding lines
+  expected: 9
+  observed: 9
+
+PASS restless has 9 notes
+  expected: 9
+  observed: 9
+
+PASS restless has 9 grounding lines
+  expected: 9
+  observed: 9
+
+PASS need a sign has 9 notes
+  expected: 9
+  observed: 9
+
+PASS need a sign has 9 grounding lines
+  expected: 9
+  observed: 9
+
+PASS a draw has 4 words
+  expected: 4
+  observed: 4
+
+PASS a draw uses 4 categories
+  expected: 4
+  observed: 4
+
+PASS an immediate repeat draw is avoided
+  expected: true
+  observed: true
+
+PASS the word draw does not take a feeling
+  expected: true
+  observed: true
+
+PASS back from the words returns to the prompts
+  expected: arrived
+  observed: arrived
+
+PASS the reset asks for 5 bubbles
+  expected: 5
+  observed: 5
+
+PASS finishing the bubbles stays on the note
+  expected: in_ritual
+  observed: in_ritual
+
+PASS all 5 bubbles are popped
+  expected: 5
+  observed: 5
+
+PASS the guide does not name a route
+  expected: The reset is complete.
+  observed: The reset is complete.
+
+PASS carry returns to the prompts
+  expected: arrived
+  observed: arrived
+
+PASS carry clears the note from the screen
+  expected: null
+  observed: null
+
+PASS reopen restores the jar
+  expected: restored
+  observed: restored
+
+PASS reopen keeps both notes
+  expected: 2
+  observed: 2
+
+PASS the newest note is first
+  expected: cloud
+  observed: cloud
+
+PASS the restored note is still note 7 for meadow
+  expected: Let the loudest worry stand aside for a minute.
+  observed: Let the loudest worry stand aside for a minute.
+
+PASS a damaged jar file is rejected
+  expected: false
+  observed: false
+
+PASS damaged jar reason
+  expected: not_json
+  observed: not_json
+
+PASS damaged jar message
+  expected: That file is not valid JSON. Nothing was changed.
+  observed: That file is not valid JSON. Nothing was changed.
+
+PASS a damaged file does not replace the jar
+  expected: 2
+  observed: 2
+
+PASS a settings file is not accepted as a jar
+  expected: wrong_kind
+  observed: wrong_kind
+
+PASS the jar is unchanged after the wrong file
+  expected: 2
+  observed: 2
+
+PASS a damaged stored jar is cleared safely
+  expected: damaged
+  observed: damaged
+
+PASS the cleared jar has no notes
+  expected: 0
+  observed: 0
+
+PASS the replacement jar is valid
+  expected: true
+  observed: true
+
+PASS jar file kind
+  expected: lucky-zip-jar
+  observed: lucky-zip-jar
+
+PASS jar file has no volume setting
+  expected: undefined
+  observed: undefined
+
+PASS saving settings succeeds
+  expected: true
+  observed: true
+
+PASS reopen restores volume
+  expected: 0.25
+  observed: 0.25
+
+PASS reopen restores sensitivity
+  expected: 1.6
+  observed: 1.6
+
+PASS reopen restores larger text
+  expected: true
+  observed: true
+
+PASS volume above 1 is rejected
+  expected: bad_volume
+  observed: bad_volume
+
+PASS rejected volume keeps 0.25
+  expected: 0.25
+  observed: 0.25
+
+PASS sensitivity above 2 is rejected
+  expected: bad_sensitivity
+  observed: bad_sensitivity
+
+PASS rejected sensitivity keeps 1.6
+  expected: 1.6
+  observed: 1.6
+
+PASS saving a note does not erase volume
+  expected: 0.25
+  observed: 0.25
+
+PASS replacing the jar still keeps volume
+  expected: 0.25
+  observed: 0.25
+
+PASS a settings file with volume 4 is rejected
+  expected: bad_volume
+  observed: bad_volume
+
+PASS volume 4 does not change the saved volume
+  expected: 0.25
+  observed: 0.25
+
+PASS volume error message
+  expected: Volume must be a number from 0 to 1. Settings were not changed.
+  observed: Volume must be a number from 0 to 1. Settings were not changed.
+
+PASS a new browser can follow reduced-motion by default
+  expected: true
+  observed: true
+
+PASS a saved motion choice wins over the system preference
+  expected: false
+  observed: false
+
+PASS the old card covers more than half the cookie
+  expected: true
+  observed: true
+
+PASS the centered cookie is not covered
+  expected: 0
+  observed: 0
+
+PASS the old layout hides at least 3 bubbles
+  expected: true
+  observed: true
+
+PASS the ring hides no bubbles
+  expected: 0
+  observed: 0
+
+PASS the centered cookie is larger
+  expected: true
+  observed: true
+
+PASS bottleneck description
+  expected: The note card covered the cracked cookie, and the bubbles sat on that card, so the grounding visual disappeared after one click.
+  observed: The note card covered the cracked cookie, and the bubbles sat on that card, so the grounding visual disappeared after one click.
+
+PASS performance report states expected and observed
+  expected: true
+  observed: true
+
+PASS ring bubbles stay on the stage
+  expected: true
+  observed: true
+
+PASS ink on the page background is at least 4.5 to 1 (observed 11.69)
+  expected: true
+  observed: true
+
+PASS muted text on the page background is at least 4.5 to 1 (observed 7.33)
+  expected: true
+  observed: true
+
+PASS styles include a visible keyboard focus ring
+  expected: true
+  observed: true
+
+PASS styles include larger text
+  expected: true
+  observed: true
+
+PASS styles include reduced motion
+  expected: true
+  observed: true
+
+PASS text is set in Arial
+  expected: true
+  observed: true
+
+PASS sparkles sit in the background
+  expected: true
+  observed: true
+
+PASS page includes #crackBtn
+  expected: true
+  observed: true
+
+PASS page includes #leaveEarlyBtn
+  expected: true
+  observed: true
+
+PASS page includes #spawnBubblesBtn
+  expected: true
+  observed: true
+
+PASS page includes #flipSlipBtn
+  expected: true
+  observed: true
+
+PASS page includes #saveJarBtn
+  expected: true
+  observed: true
+
+PASS page includes #volumeSlider
+  expected: true
+  observed: true
+
+PASS page includes #sensitivitySlider
+  expected: true
+  observed: true
+
+PASS page includes #largeTextInput
+  expected: true
+  observed: true
+
+PASS page includes #reduceMotionInput
+  expected: true
+  observed: true
+
+PASS page includes #downloadProgressBtn
+  expected: true
+  observed: true
+
+PASS page includes #loadProgressBtn
+  expected: true
+  observed: true
+
+PASS page includes #downloadSettingsBtn
+  expected: true
+  observed: true
+
+PASS page includes #loadSettingsBtn
+  expected: true
+  observed: true
+
+PASS page includes #runPerfBtn
+  expected: true
+  observed: true
+
+PASS page includes #backWordBtn
+  expected: true
+  observed: true
+
+PASS page announces status changes
+  expected: true
+  observed: true
+
+PASS the word prompt asks which word calls to you
+  expected: true
+  observed: true
+
+PASS the grounding button is named
+  expected: true
+  observed: true
+
+PASS run guide names the test command
+  expected: true
+  observed: true
+
+PASS scene keeps the crack close to center
+  expected: true
+  observed: true
+
+PASS scene measures the cookie layout
+  expected: true
+  observed: true
+
+PASS scene exposes camera sensitivity
+  expected: true
+  observed: true
+
+PASS particle system stays off until the first burst
+  expected: true
+  observed: true
+
+PASS app applies volume
+  expected: true
+  observed: true
+
+PASS try another returns to the prompts without saving
+  expected: true
+  observed: true
+
+PASS app reads the word into a digit
+  expected: true
+  observed: true
+
+PASS app can import a jar file
+  expected: true
+  observed: true
+
+PASS app always starts a fresh visit
+  expected: true
+  observed: true
+
+PASS mission module does not touch storage
+  expected: true
+  observed: true
+
+PASS mission module does not turn letters into digits
+  expected: true
+  observed: true
+
+PASS mission module does not know about sensitivity
+  expected: true
+  observed: true
+
+PASS screen steps do not write a save file
+  expected: true
+  observed: true
+
+PASS settings module does not know the fortune digit
+  expected: true
+  observed: true
+
+PASS fortune math does not touch storage
+  expected: true
+  observed: true
+
+PASS scenic categories are not stored on the feelings
+  expected: true
+  observed: true
+
+PASS fortune data does not touch storage
+  expected: true
+  observed: true
+
+PASS jar and settings use different storage keys
+  expected: true
+  observed: true

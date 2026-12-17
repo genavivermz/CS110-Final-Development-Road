@@ -1,0 +1,17 @@
+{
+  "bottleneck": "The note card covered the cracked cookie, and the bubbles sat on that card, so the grounding visual disappeared after one click.",
+  "stage": {
+    "width": 1200,
+    "height": 800
+  },
+  "baseline": {
+    "cookieCovered": 1,
+    "bubblesHidden": 4,
+    "cookieArea": 78400
+  },
+  "improved": {
+    "cookieCovered": 0,
+    "bubblesHidden": 0,
+    "cookieArea": 144400
+  }
+}

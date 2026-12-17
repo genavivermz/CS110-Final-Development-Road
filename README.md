@@ -24,10 +24,21 @@ Generic wellness apps often feel clinical, cluttered, or overwhelming when your 
 
 ### File structure
 ```text
-fortune-cookie/
-├── index.html   # Canvas, feeling selector, random word picker, and slip overlay
-├── style.css    # Minimal pastel UI & 3D slip flip styling
-├── fortunes.js  # Notes & grounding cues mapped by feeling + intuitive word bank
-├── scene.js     # Babylon.js scene, cookie crack animation, and 3D jar
-└── README.md
+index.html          Page, buttons, and dialogs
+style.css           Layout, contrast, focus, and motion
+app.js              Connects the pages, the digit, the jar, and the scene
+fortunes.js         Nine notes and nine grounding lines for each feeling
+scene.js            3D cookie, jar, and camera
+sound.js            Music and chimes, with a volume control
+logic/fortune.js    Scenic words, letter values, and the one-digit note
+logic/mission.js    Check-in steps
+logic/progress.js   In-memory steps, not the save file
+logic/settings.js   Volume and sensitivity, stored separately
+logic/jar.js        Notes that reload, plus damaged-file handling
+logic/perf.js       Cookie coverage before and after the layout change
+tests/run-tests.mjs Expected-versus-observed checks
+evidence/           Test report, sample saves, and timing
+docs/module-diagram.svg
+design/             Shirt graphic, mockup, and explanation
+EVIDENCE-MAP.md         Walkthrough for each graded part
 ```

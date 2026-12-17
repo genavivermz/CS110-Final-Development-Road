@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "kind": "lucky-zip-jar",
+  "notes": [
+    {
+      "feeling": "overwhelmed",
+      "word": "cloud",
+      "digit": 1,
+      "note": "One small task is enough for this hour.",
+      "grounding": "Name one thing you can finish in the next ten minutes.",
+      "date": "12/16/2026"
+    },
+    {
+      "feeling": "overwhelmed",
+      "word": "meadow",
+      "digit": 7,
+      "note": "Let the loudest worry stand aside for a minute.",
+      "grounding": "Trace a circle on the table with one finger.",
+      "date": "12/16/2026"
+    }
+  ]
+}
