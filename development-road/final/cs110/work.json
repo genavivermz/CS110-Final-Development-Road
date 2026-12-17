@@ -168,9 +168,9 @@
       }
     },
     "dailyDraft": {
-      "meeting": "CS110-2026-12-15",
-      "worked": "Fully articulated points plan, first task, and clarified direction for lucky.zip.",
-      "next": "Build the 3D animation aspect and work on surrounding UI/UX.",
+      "meeting": "CS110-2026-12-10",
+      "worked": "- Finished all notes and grounding lines.\n- Coded logic/fortune.js to handle the four random word categories, letter values, and single-digit reduction math process I developed.",
+      "next": "Sketch out the check in flow steps and amplify current basic page and dialogs into feeling gentler and easier on the eyes. Will need to implement accessibility features too.",
       "blocker": "",
       "evidence": ""
     },
@@ -259,6 +259,102 @@
         "revision": 2,
         "worked": "Fully articulated points plan, first task, and clarified direction for lucky.zip.",
         "next": "Build the 3D animation aspect and work on surrounding UI/UX.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Program 3D cookie crack sequence",
+            "due": "2026-12-17T14:39",
+            "done": true,
+            "result": "Everything is working as expected."
+          }
+        ]
+      },
+      {
+        "date": "2026-11-17",
+        "revision": 1,
+        "worked": "- Brainstormed concepts for an app that wouldn't include Unity\n- Decided on going in the mental health direction\n- Figured I should use calming, pastel-colored UI and gentle text",
+        "next": "Figure out name & come up with a meaningful way to help people with mental health, given the limitations of a digital tool.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Program 3D cookie crack sequence",
+            "due": "2026-12-17T14:39",
+            "done": true,
+            "result": "Everything is working as expected."
+          }
+        ]
+      },
+      {
+        "date": "2026-11-19",
+        "revision": 1,
+        "worked": "- Came up with project name, lucky.zip\n- Decided to make the interaction be of the user opening a fortune cookie with an encouraging note\n- Figured out key limitation: digital tools with the purpose of giving people their \"fortune\" feels over-engineered and impersonal\n- Set up README file",
+        "next": "Come up with randomization method to shuffle fortune notes to evoke a feeling of receiving a destined message.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Program 3D cookie crack sequence",
+            "due": "2026-12-17T14:39",
+            "done": true,
+            "result": "Everything is working as expected."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "revision": 1,
+        "worked": "- Came up with letter-sum randomization method where each letter corresponding with selected prompt choices maps to a=1 through z=26. The values add up and the digits keep adding until a single digit from 1-9 remains to select a note.\n- Settled on idea of having 5 feelings, each with its own set of 9 notes that correlate with the user's problem.",
+        "next": "Start writing out the 5 feeling categories and corresponding notes. Maybe add another function to the notes.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Program 3D cookie crack sequence",
+            "due": "2026-12-17T14:39",
+            "done": true,
+            "result": "Everything is working as expected."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "revision": 1,
+        "worked": "- Outlined repository files and mapped out basic folder layout: logic, testing folder, evidence, and design for my t-shirt design feature.\n- Added starter files for index.html, style.css, and fortunes.js.",
+        "next": "Begin drafting actual fortune notes and add grounding exercises for the five feelings in fortunes.js.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Program 3D cookie crack sequence",
+            "due": "2026-12-17T14:39",
+            "done": true,
+            "result": "Everything is working as expected."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "revision": 1,
+        "worked": "- Wrote out first batch of fortune notes & matching grounding exercises\n- Mainly consisted of writing, editing, and using AI to assist in brainstorming stage (and to help simplify my language so as to not overwhelm the user).",
+        "next": "Finish remaining notes so that every feeling has all nine notes & nine grounding exercises. Also add word categories that will be used for the letter-sum randomization method.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Program 3D cookie crack sequence",
+            "due": "2026-12-17T14:39",
+            "done": true,
+            "result": "Everything is working as expected."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "revision": 1,
+        "worked": "- Finished all notes and grounding lines.\n- Coded logic/fortune.js to handle the four random word categories, letter values, and single-digit reduction math process I developed.",
+        "next": "Sketch out the check in flow steps and amplify current basic page and dialogs into feeling gentler and easier on the eyes. Will need to implement accessibility features too.",
         "blocker": "",
         "evidence": "",
         "tasks": [
