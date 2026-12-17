@@ -161,9 +161,9 @@
         "done": true
       },
       "profile": {
-        "result": "",
+        "result": "I measured the same cookie opening scene before and after trying out a different layout style. The old style had the fortune note card covering the cracked open cookie, and the bubbles overwhelmed the screen. Now, the note is a short card along the bottom and the cookie is a more central aspect of the lucky.zip experience, ensuring the purpose of these digital grounding exercises remain intact and not overshadowed by content layouts.",
         "test": "Input: I crack a cookie then click begin bubble reset. I also open Performance and click measure baseline and improved.\nExpected: The cracked cookie stays in the center, the fortune is at the bottom, and the bubbles are oriented around the cookie instead of being right on top of the note.\nObserved: The cookie stayed open in the center and the five bubbles sat in an arc around it. On the same 1200x800 area + the old layout covered all of the cookie and hid some bubbles, but the new layout covers none of the cookie and hid no bubbles.",
-        "link": "",
+        "link": "logic/perf.js, scene.js, style.css, evidence/performance.json, evidence/test-results.txt",
         "done": true
       }
     },
