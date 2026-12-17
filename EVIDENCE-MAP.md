@@ -83,6 +83,8 @@ Code: `logic/fortune.js`, `fortunes.js`, `logic/mission.js`, `app.js`.
 
 Tab moves, Enter activates the hovered/selected button, C cracks the cookie while that step is open, Esc closes the jar, Focus is a dark outline.
 
+**Test**: Andy tested the app, and he couldn't tell what the earlier buttons on the fortune slip meant. Previously, I used language like "flip slip" to indicate they should flip the note for the grounding exercise, and I changed it to say "try grounding exercise." Another old one initially said "carry this with you" to allow the user to not save the fortune slip but to go back to the start, and I renamed it "try another" for better clarity and user experience.
+
 Measured contrast:
 - Main text `#243646` on `#faf8f2`: 11.69:1
 - Secondary text `#3e5566` on `#faf8f2`: 7.33:1
