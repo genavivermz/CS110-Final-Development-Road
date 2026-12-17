@@ -120,7 +120,7 @@
     "evidence": {
       "core": {
         "result": "Can open lucky.zip, pick a feeling, pick one of four words, and crack open the cookie to read my fortune/grounding message. The word's letters (of the 4 words) are converted into numbers, summed until it reaches one digit, and that digit opens one of the notes numbered under each feeling. The grounding note, the bubble activity, and the jar all run from the buttons.",
-        "test": "Choose a feeling, one of four words, and click to crack the cookie --> cookie opens in the center, slip shows the note for that word --> I chose overwhelmed, then fern, and cracked, and slip showed \"Let the loudest worry stand aside for a minute.\"",
+        "test": "Input: Choose a feeling, one of four words, and click to crack the cookie.\nExpected: Cookie opens in the center, slip shows the note for that word.\nObserved: I chose overwhelmed, then fern, and cracked, and slip showed \"Let the loudest worry stand aside for a minute.\"",
         "link": "",
         "done": true
       },
@@ -132,9 +132,21 @@
       },
       "branch": {
         "result": "",
-        "test": "I choose overwhelmed and crack two different words, cloud and meadow -->",
+        "test": "Input: I choose overwhelmed and crack two different words, cloud and meadow.\nExpected: cloud's letters sum to 55, then 10, then 1, so note 1 opens; meadow's letters sum to 61, then 7, so note 7 opens.\nObserved: cloud opened \"One small task is enough for this hour.\" meadow opened \"Let the loudest worry stand aside for a minute.\"",
         "link": "",
         "done": true
+      },
+      "access": {
+        "result": "",
+        "test": "Input: I use only the keyboard, I tab to a feeling and press Enter, tab to a word and press Enter, then press Enter or C to crack the cookie.\nExpected: Each step moves forward accordingly, the focused button has a visible outline, and the text remains easy to read through visual contrast.\nObserved: The keyboard path reaches the note, focus showed as a dark outline, and main text measures 11.69:1 and soft text measures 7.33:1 (both above 4.5:1, which marks that at or above that as being readable!)",
+        "link": "",
+        "done": true
+      },
+      "modular": {
+        "result": "",
+        "test": "Input:",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
