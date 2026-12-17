@@ -144,9 +144,27 @@
       },
       "modular": {
         "result": "",
-        "test": "Input:",
+        "test": "Input: I follow one check in from a feeling, to a word, to the open cookie, and I look at which file owns each step.\nExpected: The letter sum stays in logic/fortune.js, the cookie cracking scene and the settings file don't contain that math.\nObserved: Changing the digit rule is confined to logic/fortune.js and the scene still only draws the cookie and the settings file still only stores volume and sensitivity, passing the boundary checks.",
         "link": "",
-        "done": false
+        "done": true
+      },
+      "settings": {
+        "result": "",
+        "test": "Input: I set the volume to 30% and camera sensitivity to 1.60x, reload the page, then load evidence/damaged-settings.json.\nExpected: The sliders come back after reloading, volume of 4 is rejected without changing the saved volume.\nObserved: After reloading, the volume and sensitivity were still what I had set, and the page was back on the feelings prompt. Loading the file with volume 4 was rejected and the saved volume stayed 0.25.",
+        "link": "",
+        "done": true
+      },
+      "tshirt": {
+        "result": "",
+        "test": "Input: I open design/lucky-zip-mark.png and design/lucky-zip-shirt.png.\nExpected: \"// lucky\" with my clover design is readable on the graphic and that same mark is just copied over onto the white shirt too.\nObserved: Both images show that mark!",
+        "link": "",
+        "done": true
+      },
+      "profile": {
+        "result": "",
+        "test": "Input: I crack a cookie then click begin bubble reset. I also open Performance and click measure baseline and improved.\nExpected: The cracked cookie stays in the center, the fortune is at the bottom, and the bubbles are oriented around the cookie instead of being right on top of the note.\nObserved: The cookie stayed open in the center and the five bubbles sat in an arc around it. On the same 1200x800 area + the old layout covered all of the cookie and hid some bubbles, but the new layout covers none of the cookie and hid no bubbles.",
+        "link": "",
+        "done": true
       }
     },
     "dailyDraft": {
