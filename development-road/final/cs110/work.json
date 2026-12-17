@@ -13,7 +13,8 @@
       "access",
       "modular",
       "settings",
-      "tshirt"
+      "tshirt",
+      "profile"
     ],
     "engine": "Visual Studio Code / Babylon.js / HTML, CSS, JavaScript",
     "environmentTest": true,
@@ -179,6 +180,12 @@
         "code": "R24",
         "title": "Project T-shirt design + mockup",
         "evidence": "Create an original graphic connected to your project in Canva or another design tool. Submit the editable source or export, a readable PNG and a shirt mockup, plus a short design explanation. No purchase or paid account is required."
+      },
+      {
+        "id": "profile",
+        "code": "R12",
+        "title": "Measure and improve performance",
+        "evidence": "Record a repeatable baseline, identify a measured bottleneck, improve it and compare results."
       }
     ],
     "tasks": [
