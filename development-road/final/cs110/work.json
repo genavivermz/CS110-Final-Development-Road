@@ -168,9 +168,9 @@
       }
     },
     "dailyDraft": {
-      "meeting": "CS110-2026-12-10",
-      "worked": "- Finished all notes and grounding lines.\n- Coded logic/fortune.js to handle the four random word categories, letter values, and single-digit reduction math process I developed.",
-      "next": "Sketch out the check in flow steps and amplify current basic page and dialogs into feeling gentler and easier on the eyes. Will need to implement accessibility features too.",
+      "meeting": "CS110-2026-12-17",
+      "worked": "- Put together invoice for the project's point agreements, matched each agreed condition to the points I had docked.\n- Checked my final project against my rubric to make sure everything went right.\n- Re-opened and was able to complete past missed daily reports!\n- On my off-days, I implemented the larger, more time-consuming aspects of my project, such as the tests, evidence map, logic, and uploaded everything to my GitHub repository last night after ensuring everything ran right on my end.",
+      "next": "Submit invoice, fill out daily reports I missed, receive my FINAL code, and submit my final!",
       "blocker": "",
       "evidence": ""
     },
@@ -365,6 +365,22 @@
             "result": "Everything is working as expected."
           }
         ]
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 1,
+        "worked": "- Put together invoice for the project's point agreements, matched each agreed condition to the points I had docked.\n- Checked my final project against my rubric to make sure everything went right.\n- Re-opened and was able to complete past missed daily reports!\n- On my off-days, I implemented the larger, more time-consuming aspects of my project, such as the tests, evidence map, logic, and uploaded everything to my GitHub repository last night after ensuring everything ran right on my end.",
+        "next": "Submit invoice, fill out daily reports I missed, receive my FINAL code, and submit my final!",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Program 3D cookie crack sequence",
+            "due": "2026-12-17T14:39",
+            "done": true,
+            "result": "Everything is working as expected."
+          }
+        ]
       }
     ]
   },
@@ -480,5 +496,383 @@
       }
     ]
   },
-  "completedReports": []
+  "completedReports": [
+    {
+      "project": "Genavive's Final Mission",
+      "path": "desktop",
+      "selected": [
+        "save",
+        "branch",
+        "access",
+        "modular",
+        "settings",
+        "tshirt",
+        "profile"
+      ],
+      "engine": "Visual Studio Code / Babylon.js / HTML, CSS, JavaScript",
+      "gitEvidence": "Ran git status, git add ., git commit -m \"Test commit: verify Git and GitHub connection\", and git push origin main after updating README.md. \nCommit 6172028 was pushed to main and the CS110-Final-Development-Road repository opened displaying the updated README.md file and latest commit message.",
+      "ai": "Gemini, ChatGPT",
+      "aiVerify": "Compare against ChatGPT responses, research solo if skeptical, run tests.",
+      "notes": "What I know:\n- Very comfortable with VS Code as IDE\n- Comfortable with Unity, but more so Babylon.js\n- Well-versed in C#, HTML, CSS, Python, but especially in JavaScript and C++\n- Highly comfortable using Git/GitHub and designing game states & UI\nExample of work I can do:\n- Can build basic objects in gameplay\n- Can design websites tailored to different stories/missions/utilities\nQuestions to resolve:\n- How will I plot out the project's milestones and architecture so everything stays manageable and easy to reference?",
+      "plan": "I chose this style and idea because mental health is a central concern of mine, and the designs (soft, pastel) add to the soothing/palliative approach. Babylon.js was also best due to the relatively simple architecture required for effectiveness for a more casual-use app.",
+      "board": {
+        "nodes": [
+          {
+            "id": "838316d4-8f85-4b9e-b314-8745864a7f37",
+            "kind": "box",
+            "x": 30.204095194396018,
+            "y": 31.78106994421546,
+            "w": 173.4137178884023,
+            "h": 88.55170111610619,
+            "text": "lucky.zip: Interactive 3D mental health and grounding check-in built with Babylon.js and Web Audio, pairing themed word draws with a crackable for",
+            "owner": "",
+            "due": "",
+            "description": ""
+          },
+          {
+            "id": "fb37ace0-0a06-400e-a4b6-db2174347f4f",
+            "kind": "box",
+            "x": 288.84983036252845,
+            "y": 39.202233945972495,
+            "w": 150,
+            "h": 70,
+            "text": "index.html, style.css, fortunes.js, scene.js, sound.js (built with Babylon.js)",
+            "owner": "",
+            "due": "",
+            "description": ""
+          },
+          {
+            "id": "d47d2417-a1d1-4227-bf31-7b011c91d082",
+            "kind": "box",
+            "x": 497.402591742361,
+            "y": 41.98514390653139,
+            "w": 150,
+            "h": 70,
+            "text": "Selecting a feeling prompt, cracking 3D fortune cookie, flipping paper slip for grounding exercise, browsing saved notes in a 3D jar.",
+            "owner": "",
+            "due": "",
+            "description": ""
+          },
+          {
+            "id": "ed5d264c-886b-4a60-a9b4-53a8f93cb966",
+            "kind": "box",
+            "x": 716.1595757090693,
+            "y": 44.76807509917029,
+            "w": 150,
+            "h": 70,
+            "text": "Maps feelings to themes, shuffles words, animated 3D cookie splitting, reveals grounding cues, plays audio, persists notes.",
+            "owner": "",
+            "due": "",
+            "description": ""
+          },
+          {
+            "id": "32a96e10-0273-4c95-97c2-d8f736b3703c",
+            "kind": "box",
+            "x": 816.1781055043054,
+            "y": 175.56586238527777,
+            "w": 150,
+            "h": 70,
+            "text": "Delivered via GitHub repository; in web/mobile app format",
+            "owner": "",
+            "due": "",
+            "description": ""
+          }
+        ],
+        "edges": [
+          {
+            "from": "838316d4-8f85-4b9e-b314-8745864a7f37",
+            "to": "fb37ace0-0a06-400e-a4b6-db2174347f4f"
+          },
+          {
+            "from": "fb37ace0-0a06-400e-a4b6-db2174347f4f",
+            "to": "d47d2417-a1d1-4227-bf31-7b011c91d082"
+          },
+          {
+            "from": "d47d2417-a1d1-4227-bf31-7b011c91d082",
+            "to": "ed5d264c-886b-4a60-a9b4-53a8f93cb966"
+          },
+          {
+            "from": "ed5d264c-886b-4a60-a9b4-53a8f93cb966",
+            "to": "32a96e10-0273-4c95-97c2-d8f736b3703c"
+          }
+        ],
+        "strokes": []
+      },
+      "huddle": {
+        "stage": 2,
+        "returned": true,
+        "goal": "HTML canvas running scene with cookie object, keyframe animation, basic fortune slip overlay with grounding message.",
+        "personal": "As the sole developer, I handle lucky.zip's development end-to-end in architecture, 3D modeling/animations, storage, data, and atmosphere curation.",
+        "questions": "None for now"
+      },
+      "evidence": {
+        "core": {
+          "result": "Can open lucky.zip, pick a feeling, pick one of four words, and crack open the cookie to read my fortune/grounding message. The word's letters (of the 4 words) are converted into numbers, summed until it reaches one digit, and that digit opens one of the notes numbered under each feeling. The grounding note, the bubble activity, and the jar all run from the buttons.",
+          "test": "Input: Choose a feeling, one of four words, and click to crack the cookie.\nExpected: Cookie opens in the center, slip shows the note for that word.\nObserved: I chose overwhelmed, then fern, and cracked, and slip showed \"Let the loudest worry stand aside for a minute.\"",
+          "link": "https://genavivermz.github.io/CS110-Final-Development-Road/ - logic/fortune.js - fortunes.js - app.js - scene.js - EVIDENCE-MAP.md - evidence/test-results.txt",
+          "done": true
+        },
+        "save": {
+          "result": "The jar is able to store saved fortune notes. You open a note, select \"add to jar,\" close the page and open it again, and the note is still in the jar and the screen is back to the feeling prompts! If I load a broken file, the jar is left alone.",
+          "test": "Input: I click add to jar, close the page, and open it again then load evidence/damaged-jar.json.\nExpected: The note is still in the jar, the feeling prompts show up, and the broken file doesn't erase the jar.\nObserved: The jar still had the note and the page had the prompts; the broken file said \"That file is not valid JSON. Nothing was changed.\" The jar count of notes stayed the same.",
+          "link": "logic/jar.js, app.js, evidence/sample-jar.json, evidence/damaged-jar.json, evidence/test-results.txt",
+          "done": true
+        },
+        "branch": {
+          "result": "Each feeling contains nine possible fortune notes. The word you pick is turned into one digit and that digit corresponds to a numbered note. Two words on the same feeling open two different notes, and try another button goes back to the feelings prompt without saving the fortune note.",
+          "test": "Input: I choose overwhelmed and crack two different words, cloud and meadow.\nExpected: cloud's letters sum to 55, then 10, then 1, so note 1 opens; meadow's letters sum to 61, then 7, so note 7 opens.\nObserved: cloud opened \"One small task is enough for this hour.\" meadow opened \"Let the loudest worry stand aside for a minute.\"",
+          "link": "logic/fortune.js, logic/mission.js, fortunes.js, evidence/sample-cloud-note.txt, evidence/sample-meadow-note.txt, evidence/test-results.txt",
+          "done": true
+        },
+        "access": {
+          "result": "I can go through the first two prompts with just the keyboard. Tab moves, Enter activates the focused button, and C cracks open the cookie.",
+          "test": "Input: I use only the keyboard, I tab to a feeling and press Enter, tab to a word and press Enter, then press Enter or C to crack the cookie.\nExpected: Each step moves forward accordingly, the focused button has a visible outline, and the text remains easy to read through visual contrast. The buttons Andy first struggled with are easy to navigate now.\nObserved: The keyboard path reaches the note, focus showed as a dark outline, and main text measures 11.69:1 and soft text measures 7.33:1 (both above 4.5:1, which marks that at or above that as being readable!) The slip buttons now say try grounding exercise and try another (clearer language).",
+          "link": "index.html, style.css, app.js, EVIDENCE-MAP.md, evidence/test-results.txt",
+          "done": true
+        },
+        "modular": {
+          "result": "Each file works for one purpose, docs/module-diagram.svg reflects those. The letter sum randomization method I used is in logic/fortune.js. The scene only draws the cookie, settings only stores volume and sensitivity controls, and I can change the digit sum rule in the fortune file without rewriting the other files.",
+          "test": "Input: I follow one check in from a feeling, to a word, to the open cookie, and I look at which file owns each step.\nExpected: The letter sum stays in logic/fortune.js, the cookie cracking scene and the settings file don't contain that math.\nObserved: Changing the digit rule is confined to logic/fortune.js and the scene still only draws the cookie and the settings file still only stores volume and sensitivity, passing the boundary checks.",
+          "link": "docs/module-diagram.svg, logic/fortune.js, logic/mission.js, logic/jar.js, logic/settings.js, scene.js, evidence/test-results.txt",
+          "done": true
+        },
+        "settings": {
+          "result": "Implemented volume, camera sensitivity, text sizing, and reduced motion to save on their own in a different file from the jar file. After reloading, the settings are restored and the screen goes back to the first feeling prompts.",
+          "test": "Input: I set the volume to 30% and camera sensitivity to 1.60x, reload the page, then load evidence/damaged-settings.json.\nExpected: The sliders come back after reloading, volume of 4 is rejected without changing the saved volume.\nObserved: After reloading, the volume and sensitivity were still what I had set, and the page was back on the feelings prompt. Loading the file with volume 4 was rejected and the saved volume stayed 0.25.",
+          "link": "logic/settings.js, app.js, evidence/sample-settings.json, evidence/damaged-settings.json, evidence/test-results.txt",
+          "done": true
+        },
+        "tshirt": {
+          "result": "I designed a t-shirt and sole graphic for lucky.zip, using an olive green and web style. Features \"// lucky\" with clovers growing out of it + some kaomoji sparkles to add to the web aesthetic I was going for.",
+          "test": "Input: I open design/lucky-zip-mark.png and design/lucky-zip-shirt.png.\nExpected: \"// lucky\" with my clover design is readable on the graphic and that same mark is just copied over onto the white shirt too.\nObserved: Both images show that mark!",
+          "link": "design/lucky-zip-mark.png, design/lucky-zip-shirt.png, design/DESIGN.md",
+          "done": true
+        },
+        "profile": {
+          "result": "I measured the same cookie opening scene before and after trying out a different layout style. The old style had the fortune note card covering the cracked open cookie, and the bubbles overwhelmed the screen. Now, the note is a short card along the bottom and the cookie is a more central aspect of the lucky.zip experience, ensuring the purpose of these digital grounding exercises remain intact and not overshadowed by content layouts.",
+          "test": "Input: I crack a cookie then click begin bubble reset. I also open Performance and click measure baseline and improved.\nExpected: The cracked cookie stays in the center, the fortune is at the bottom, and the bubbles are oriented around the cookie instead of being right on top of the note.\nObserved: The cookie stayed open in the center and the five bubbles sat in an arc around it. On the same 1200x800 area + the old layout covered all of the cookie and hid some bubbles, but the new layout covers none of the cookie and hid no bubbles.",
+          "link": "logic/perf.js, scene.js, style.css, evidence/performance.json, evidence/test-results.txt",
+          "done": true
+        }
+      },
+      "requirements": [
+        {
+          "id": "core",
+          "code": "R01",
+          "title": "Working project foundation",
+          "evidence": "Working source and build (60); authored program logic (35); meaningful tests (20); run guide and evidence map (20); individual explanation (15)."
+        },
+        {
+          "id": "save",
+          "code": "R02",
+          "title": "Save and restore progress",
+          "evidence": "Save meaningful state; close and reopen the program; demonstrate correct restoration and invalid-file handling."
+        },
+        {
+          "id": "branch",
+          "code": "R03",
+          "title": "Branching story or mission state",
+          "evidence": "Demonstrate at least two meaningful outcomes, their conditions and a state-transition test."
+        },
+        {
+          "id": "access",
+          "code": "R08",
+          "title": "Accessible controls and interface",
+          "evidence": "Demonstrate keyboard access, readable contrast, clear feedback and one user-tested accessibility improvement."
+        },
+        {
+          "id": "modular",
+          "code": "R09",
+          "title": "Modular architecture",
+          "evidence": "Show a module/class diagram, clear responsibilities and a change made without rewriting unrelated systems."
+        },
+        {
+          "id": "settings",
+          "code": "R04",
+          "title": "Settings that persist",
+          "evidence": "Provide useful settings, validate changes, save them and demonstrate restoration. This must extend beyond the same progress data."
+        },
+        {
+          "id": "tshirt",
+          "code": "R24",
+          "title": "Project T-shirt design + mockup",
+          "evidence": "Create an original graphic connected to your project in Canva or another design tool. Submit the editable source or export, a readable PNG and a shirt mockup, plus a short design explanation. No purchase or paid account is required."
+        },
+        {
+          "id": "profile",
+          "code": "R12",
+          "title": "Measure and improve performance",
+          "evidence": "Record a repeatable baseline, identify a measured bottleneck, improve it and compare results."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "a21c9cb0-8f19-4e47-8f35-71d898a09812",
+          "title": "Program 3D cookie crack sequence",
+          "owner": "Genavive Ramirez",
+          "due": "2026-12-17T14:39",
+          "done": true,
+          "result": "Everything is working as expected.",
+          "description": "Open the fortune cookie on click, burst open, reveal a 3D slip, complemented by sound of cookie cracking open.",
+          "nodeId": "",
+          "dependsOn": []
+        }
+      ],
+      "dailyNotes": [
+        {
+          "date": "2026-12-15",
+          "revision": 1,
+          "worked": "Fully articulated points plan, first task, and clarified direction for lucky.zip.",
+          "next": "Build the 3D animation aspect and work on surrounding UI/UX.",
+          "blocker": "",
+          "evidence": "",
+          "tasks": [
+            {
+              "title": "Program 3D cookie crack sequence",
+              "due": "2026-12-17T14:39",
+              "done": false,
+              "result": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "revision": 2,
+          "worked": "Fully articulated points plan, first task, and clarified direction for lucky.zip.",
+          "next": "Build the 3D animation aspect and work on surrounding UI/UX.",
+          "blocker": "",
+          "evidence": "",
+          "tasks": [
+            {
+              "title": "Program 3D cookie crack sequence",
+              "due": "2026-12-17T14:39",
+              "done": true,
+              "result": "Everything is working as expected."
+            }
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "revision": 1,
+          "worked": "- Brainstormed concepts for an app that wouldn't include Unity\n- Decided on going in the mental health direction\n- Figured I should use calming, pastel-colored UI and gentle text",
+          "next": "Figure out name & come up with a meaningful way to help people with mental health, given the limitations of a digital tool.",
+          "blocker": "",
+          "evidence": "",
+          "tasks": [
+            {
+              "title": "Program 3D cookie crack sequence",
+              "due": "2026-12-17T14:39",
+              "done": true,
+              "result": "Everything is working as expected."
+            }
+          ]
+        },
+        {
+          "date": "2026-11-19",
+          "revision": 1,
+          "worked": "- Came up with project name, lucky.zip\n- Decided to make the interaction be of the user opening a fortune cookie with an encouraging note\n- Figured out key limitation: digital tools with the purpose of giving people their \"fortune\" feels over-engineered and impersonal\n- Set up README file",
+          "next": "Come up with randomization method to shuffle fortune notes to evoke a feeling of receiving a destined message.",
+          "blocker": "",
+          "evidence": "",
+          "tasks": [
+            {
+              "title": "Program 3D cookie crack sequence",
+              "due": "2026-12-17T14:39",
+              "done": true,
+              "result": "Everything is working as expected."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "revision": 1,
+          "worked": "- Came up with letter-sum randomization method where each letter corresponding with selected prompt choices maps to a=1 through z=26. The values add up and the digits keep adding until a single digit from 1-9 remains to select a note.\n- Settled on idea of having 5 feelings, each with its own set of 9 notes that correlate with the user's problem.",
+          "next": "Start writing out the 5 feeling categories and corresponding notes. Maybe add another function to the notes.",
+          "blocker": "",
+          "evidence": "",
+          "tasks": [
+            {
+              "title": "Program 3D cookie crack sequence",
+              "due": "2026-12-17T14:39",
+              "done": true,
+              "result": "Everything is working as expected."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "revision": 1,
+          "worked": "- Outlined repository files and mapped out basic folder layout: logic, testing folder, evidence, and design for my t-shirt design feature.\n- Added starter files for index.html, style.css, and fortunes.js.",
+          "next": "Begin drafting actual fortune notes and add grounding exercises for the five feelings in fortunes.js.",
+          "blocker": "",
+          "evidence": "",
+          "tasks": [
+            {
+              "title": "Program 3D cookie crack sequence",
+              "due": "2026-12-17T14:39",
+              "done": true,
+              "result": "Everything is working as expected."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "revision": 1,
+          "worked": "- Wrote out first batch of fortune notes & matching grounding exercises\n- Mainly consisted of writing, editing, and using AI to assist in brainstorming stage (and to help simplify my language so as to not overwhelm the user).",
+          "next": "Finish remaining notes so that every feeling has all nine notes & nine grounding exercises. Also add word categories that will be used for the letter-sum randomization method.",
+          "blocker": "",
+          "evidence": "",
+          "tasks": [
+            {
+              "title": "Program 3D cookie crack sequence",
+              "due": "2026-12-17T14:39",
+              "done": true,
+              "result": "Everything is working as expected."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "revision": 1,
+          "worked": "- Finished all notes and grounding lines.\n- Coded logic/fortune.js to handle the four random word categories, letter values, and single-digit reduction math process I developed.",
+          "next": "Sketch out the check in flow steps and amplify current basic page and dialogs into feeling gentler and easier on the eyes. Will need to implement accessibility features too.",
+          "blocker": "",
+          "evidence": "",
+          "tasks": [
+            {
+              "title": "Program 3D cookie crack sequence",
+              "due": "2026-12-17T14:39",
+              "done": true,
+              "result": "Everything is working as expected."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "revision": 1,
+          "worked": "- Put together invoice for the project's point agreements, matched each agreed condition to the points I had docked.\n- Checked my final project against my rubric to make sure everything went right.\n- Re-opened and was able to complete past missed daily reports!\n- On my off-days, I implemented the larger, more time-consuming aspects of my project, such as the tests, evidence map, logic, and uploaded everything to my GitHub repository last night after ensuring everything ran right on my end.",
+          "next": "Submit invoice, fill out daily reports I missed, receive my FINAL code, and submit my final!",
+          "blocker": "",
+          "evidence": "",
+          "tasks": [
+            {
+              "title": "Program 3D cookie crack sequence",
+              "due": "2026-12-17T14:39",
+              "done": true,
+              "result": "Everything is working as expected."
+            }
+          ]
+        }
+      ],
+      "team": {
+        "name": "Genavive's Final Mission",
+        "members": [
+          {
+            "name": "Genavive Ramirez",
+            "role": "Developer"
+          }
+        ]
+      }
+    }
+  ]
 }
